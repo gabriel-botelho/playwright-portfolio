@@ -7,6 +7,8 @@ import { test, expect } from '@playwright/test';
  * para validar endpoints REST sem abrir o navegador.
  * Usa a JSONPlaceholder API (fake REST API pública).
  */
+
+//Testing
 test.describe('API Testing — JSONPlaceholder', () => {
   const BASE = 'https://jsonplaceholder.typicode.com';
 
