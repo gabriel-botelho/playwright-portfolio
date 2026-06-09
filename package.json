@@ -1,0 +1,22 @@
+{
+  "name": "playwright-portfolio",
+  "version": "1.0.0",
+  "description": "Projeto demonstrativo de automação de testes com Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:login": "playwright test tests/e2e/login.spec.ts",
+    "test:search": "playwright test tests/e2e/search.spec.ts",
+    "test:todo": "playwright test tests/e2e/todo.spec.ts",
+    "test:api": "playwright test tests/e2e/api.spec.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "dotenv": "^16.4.0"
+  }
+}
